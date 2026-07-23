@@ -1,0 +1,123 @@
+.single{
+    display: flex;
+    width: 100%;
+
+    .singleContainer{
+        flex: 6;
+        
+
+        .top{
+            display: flex;
+            padding:20px;
+            gap:20px;
+
+            .left{
+                flex: 1;
+                -webkit-box-shadow: 2px 4px 10px 1px rgba(0, 0,0,0.47); 
+                box-shadow: 2px 4px 10px 1px  rgba(201, 201,201,0.47);
+                padding: 10px;
+                position: relative;
+
+                   .form{
+                    display: flex;
+                    width: 100%;
+
+                    // flex-wrap: wrap;
+                    // background-color: aquamarine;
+                    gap: 30px;
+                    // align-items: center;
+                    // justify-content: center;
+                    padding: 20px;
+                    flex-direction: row;
+                    flex-wrap: wrap;
+
+                    .formInput{
+                        width: 20%;
+
+                        label{
+                            display: flex;
+                            align-items: center;
+                            gap: 20px;
+
+                            .icon{
+                                cursor: pointer;
+                            }
+                        }
+
+                        input{
+                            width: 50%;
+                            padding: 5px;
+                            // border: none;
+                            // border-bottom: 1px solid gray;
+
+                            &:focus{
+                                outline: none;
+                            }
+
+                            &::placeholder{
+                                color: rgb(231, 229, 229);
+                            }
+                        }
+
+                        textarea{
+
+                              width: 100%;
+                            padding: 5px;
+                            // border: none;
+                            // border-bottom: 1px solid gray;
+
+                            &:focus{
+                                outline: none;
+                            }
+
+                            &::placeholder{
+                                color: rgb(231, 229, 229);
+                            }
+
+                        }
+
+                       
+                    }
+                    button{
+                        width: 300px;
+                        border: none;
+                        // padding-left: 100px;
+                        color: white;
+                        font-size: 18px;
+                        cursor: pointer;
+                        background-color: red;
+
+                        
+                        &:disabled{
+                            cursor: not-allowed;
+                            background-color: rgb(47, 66, 47);
+                        }
+
+                        &:hover{
+                            background-color: rgb(124, 204, 124);
+                        }
+                    }
+                    }
+             
+            }
+
+            .right{
+                flex: 2;
+             
+            }
+        }
+
+        .bottom{
+            -webkit-box-shadow: 2px 4px 10px 1px rgba(0, 0,0,0.47); 
+            box-shadow: 2px 4px 10px 1px  rgba(201, 201,201,0.47);
+            margin: 20px;
+            padding: 20px;
+
+            .listTitle{
+                font-weight:500;
+                color: gray;
+                margin-bottom: 15px;
+            }
+        }
+    }
+}

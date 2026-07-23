@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "visadocglobal-d7fbd"
+  },
+  "targets": {
+    "visadocglobal-d7fbd": {
+      "hosting": {
+        "admin": [
+          "visadocglobal-admin"
+        ]
+      }
+    }
+  }
+}
